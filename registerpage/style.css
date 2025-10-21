@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(192, 130, 142);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: monospace;
+    height: 98vh;
+} 
+
+.container-card{
+    background-color: rgb(245, 194, 202);
+    padding:35px;
+    padding-right: 95px;
+    padding-left: 95px;
+    justify-content: center;
+    width:auto;
+    align-items: center;
+    border-radius: 20px;
+
+    input{
+        padding: 9px;
+        display: block;
+        margin-bottom: 4px;
+        border-radius: 10px;
+    }
+
+     button{
+        width: 70%;
+        border-radius: 20px;
+        padding: 7px;
+
+    }
+}
